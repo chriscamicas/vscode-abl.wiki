@@ -18,7 +18,8 @@ The file structures looks like this:
 }
 ```
 
-None of the different parameters is mandatory.
+None of the different parameters is mandatory, nor is this file.
+However, it is highly recommended to create this file as you may need to setup some variables to enhance your experience (for example: code completion, and syntax checking may not work).
 
 | Entry | Description |
 | ----- | ----------- |
