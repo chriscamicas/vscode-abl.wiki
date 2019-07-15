@@ -16,6 +16,7 @@ The file structures looks like this:
     ],
     "startupProcedure" : "${workspaceFolder}/vsc-oe-startup.p"
 }
+```
 
 None of the different parameters is mandatory.
 
