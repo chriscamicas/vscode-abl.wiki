@@ -1,6 +1,8 @@
 You may get an error message the first time you use this extension.
 `Progress binary not found. You should check your configuration`
 
+![Code_2019-07-15_14-11-11](https://user-images.githubusercontent.com/7702519/61216500-cbf8bb80-a70d-11e9-92b0-42cb1dfabb6c.png)
+
 This extension requires the installation of [Progress OpenEdge](https://www.progress.com/openedge/platform) locally (formerly known as Progress 4GL). It uses some binaries to execute multiple commands (syntax checking, compilation, execution). In particular, it needs the `_progres` binary (`_progres.exe` for Windows).
 
 The extension tries to locate this binary using the following rules:
